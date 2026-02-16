@@ -1,0 +1,63 @@
+[
+  {
+    "empresa": "Cristaleria San Cayetano",
+    "cliente": "Mamá",
+    "credito_total": 100000,
+    "valor_minimo": 38.997,
+    "cuota_actual": 1,
+    "total_cuotas": 3,
+    "proximo_pago": "2026-02-09",
+    "notificar_a": [
+      "whatsapp:+573028203961"
+    ]
+  },
+  {
+    "empresa": "Totto Jardín Plaza Cúcuta",
+    "cliente": "Mamá y Papá",
+    "credito_total": 0,
+    "valor_minimo": 72.762,
+    "cuota_actual": 0,
+    "total_cuotas": 3,
+    "proximo_pago": "2026-02-18",
+    "notificar_a": [
+      "whatsapp:+573028203961",
+      "whatsapp:+573241367550"
+    ]
+  },
+  {
+    "empresa": "Sistecredito Crisbel",
+    "cliente": "Crisbel",
+    "credito_total": 0,
+    "valor_minimo": 56.787,
+    "cuota_actual": 0,
+    "total_cuotas": 3,
+    "proximo_pago": "2026-02-26",
+    "notificar_a": [
+      "whatsapp:+573227890223"
+    ]
+  },
+  {
+    "empresa": "Explora Ala",
+    "cliente": "Bayron",
+    "credito_total": 0,
+    "valor_minimo": 45.489,
+    "cuota_actual": 0,
+    "total_cuotas": 2,
+    "proximo_pago": "2026-02-28",
+    "notificar_a": [
+      "whatsapp:+573208829412"
+    ]
+  },
+  {
+    "empresa": "Mundimotos Engativá",
+    "cliente": "Bayron",
+    "credito_total": 0,
+    "valor_minimo": 42.270,
+    "cuota_actual": 2,
+    "total_cuotas": 3,
+    "proximo_pago": "2026-02-06",
+    "notificar_a": [
+      "whatsapp:+573208829412"
+    ]
+  }
+]
